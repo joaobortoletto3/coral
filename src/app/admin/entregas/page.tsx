@@ -1,0 +1,3 @@
+import AdminShell from '@/components/admin/AdminShell';
+import AdminCrud from '@/components/admin/AdminCrud';
+export default function Page(){return <AdminShell><AdminCrud title="Entregas" subtitle="Controle entregadores, taxa e andamento das entregas." endpoint="/api/deliveries" searchKeys={["driver_name","status"]} fields={[{key:'order_id',label:'Pedido ID',type:'number'},{key:'driver_name',label:'Entregador'},{key:'status',label:'Status',type:'select',options:[{label:'Aguardando',value:'aguardando'},{label:'Saiu para entrega',value:'saiu'},{label:'Entregue',value:'entregue'},{label:'Cancelada',value:'cancelada'}]},{key:'fee',label:'Taxa',type:'number'}]}/></AdminShell>}

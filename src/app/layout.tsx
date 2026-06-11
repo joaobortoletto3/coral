@@ -1,0 +1,3 @@
+import './globals.css';import Header from '@/components/header/Header';import CartButton from '@/components/CartButton';
+export const metadata={title:'Coral Food',description:'Seafood & More'};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="pt"><body><Header/>{children}<CartButton/><footer className="footer"><div className="container split"><div><img src="/images/logo.png" style={{height:70}}/><p>Seafood & More — Fresco, saudável e irresistível.</p></div><div><b style={{color:'#ff4b2d'}}>HORÁRIO</b><p>Segunda a Sexta: 12h – 23h<br/>Sábado e Domingo: 12h – 00h</p><b style={{color:'#ff4b2d'}}>CONTACTO</b><p>info@coralfood.pt</p></div></div></footer></body></html>}

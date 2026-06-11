@@ -1,0 +1,3 @@
+import AdminShell from '@/components/admin/AdminShell';
+import AdminCrud from '@/components/admin/AdminCrud';
+export default function Page(){return <AdminShell><AdminCrud title="Usuários" subtitle="Adicione, edite, exclua e controle administradores, clientes e funcionários." endpoint="/api/users" searchKeys={["name","email","role"]} fields={[{key:'name',label:'Nome',required:true},{key:'email',label:'Email',type:'email',required:true},{key:'password',label:'Senha',type:'password'},{key:'role',label:'Perfil',type:'select',options:[{label:'Administrador',value:'admin'},{label:'Cliente',value:'client'},{label:'Funcionário',value:'employee'}]},{key:'phone',label:'Telefone'},{key:'address',label:'Endereço'}]}/></AdminShell>}

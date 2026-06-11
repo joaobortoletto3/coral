@@ -1,0 +1,2 @@
+'use client';
+export default function AddToCart({item}:{item:any}){function add(){const cart=JSON.parse(localStorage.getItem('cart')||'[]');const ex=cart.find((x:any)=>x.id===item.id);if(ex)ex.qty++;else cart.push({...item,qty:1});localStorage.setItem('cart',JSON.stringify(cart));dispatchEvent(new Event('cart'));alert('Produto adicionado ao carrinho!')}return <button className="btn cyan" onClick={add}>Adicionar</button>}

@@ -1,0 +1,3 @@
+import AdminShell from '@/components/admin/AdminShell';
+import AdminCrud from '@/components/admin/AdminCrud';
+export default function Page(){return <AdminShell><AdminCrud title="Produtos" subtitle="Controle completo do cardápio: preço, imagem, categoria, descrição e disponibilidade." endpoint="/api/menu" searchKeys={["name","description"]} fields={[{key:'category_id',label:'Categoria ID',type:'number'},{key:'name',label:'Nome',required:true},{key:'description',label:'Descrição',type:'textarea'},{key:'price',label:'Preço',type:'number',required:true},{key:'image',label:'Imagem / URL'},{key:'active',label:'Ativo',type:'select',options:[{label:'Sim',value:'1'},{label:'Não',value:'0'}]}]}/></AdminShell>}
